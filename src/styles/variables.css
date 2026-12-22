@@ -1,0 +1,37 @@
+
+:root {
+  /* Background colors */
+  --bg-primary: #08070d;
+  --bg-secondary: #0e0c16;
+  --bg-card: #14111f;
+  --bg-card-hover: #1b1729;
+
+  /* Purple theme */
+  --primary: #a855f7;
+  --primary-light: #c084fc;
+  --primary-dark: #7e22ce;
+  --accent: #d8b4fe;
+
+  /* Text colors */
+  --text-primary: #ffffff;
+  --text-secondary: #aaa4b8;
+  --text-muted: #777184;
+
+  /* Borders */
+  --border: rgba(168, 85, 247, 0.18);
+  --border-hover: rgba(168, 85, 247, 0.5);
+
+  /* Effects */
+  --purple-glow: 0 0 35px rgba(168, 85, 247, 0.25);
+  --purple-glow-strong: 0 0 55px rgba(168, 85, 247, 0.4);
+
+  /* Typography */
+  --font-main: "Inter", sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --section-padding: 110px 0;
+
+  /* Transitions */
+  --transition: all 0.3s ease;
+}
