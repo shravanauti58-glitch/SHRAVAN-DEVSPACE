@@ -1,4 +1,4 @@
-
+import { Bot } from "lucide-react";
 import {
   FaHtml5,
   FaCss3Alt,
@@ -14,6 +14,7 @@ import {
   SiMysql,
   SiExpress,
   SiVite,
+  SiCloudflare,
 } from "react-icons/si";
 
 export const skillCategories = [
@@ -41,6 +42,8 @@ export const skillCategories = [
     skills: [
       { name: "Git", icon: FaGitAlt },
       { name: "GitHub", icon: FaGithub },
+      { name: "ChatGPT", icon: Bot },
+      { name: "Cloudflare", icon: SiCloudflare },
     ],
   },
 ];
